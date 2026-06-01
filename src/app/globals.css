@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+@theme {
+  --color-medical-blue: #0A4D8C;
+  --color-medical-blue-light: #1A60A0;
+  --color-medical-blue-dark: #073868;
+  --color-healthcare-green: #1FA971;
+  --color-healthcare-green-light: #2EBD84;
+  --color-soft-cyan: #E0F2FE;
+  
+  --font-sans: var(--font-inter), sans-serif;
+}
+
+:root {
+  --background: #f8fafc;
+  --foreground: #0f172a;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+}
+
+.glass {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.4);
+}
+
+.glass-dark {
+  background: rgba(10, 77, 140, 0.8);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
